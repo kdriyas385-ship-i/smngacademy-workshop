@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SMNG Academy offers practical Smart Automation and Fullstack AI technology workshops.">
+    <title>SMNG Academy | Workshop</title>
+    <link rel="icon" href="smng logo.jpeg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#home" class="logo">
+        <span class="logo-icon"><img src="smng logo.jpeg" alt="SMNG Academy logo" height="45" width="45" style="border-radius: 25px;"></span>
+        <span>SMNG <small>ACADEMY</small></span> ©️ <span>ROZA <small>SOLUTIONS</small></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#workshops">Workshops</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#contact">Contact</a>
+        <a href="#register" class="nav-btn">Register Now</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="eyebrow"><i class="fa-solid fa-atom"></i> WELCOME TO SMNG ACADEMY</span>
+        <h1>Learn. Innovate.<br><span>Automate.</span></h1>
+        <p>Empower your future with next-generation technology. Explore Smart Automation and Fullstack AI through practical and skill-focused workshops.</p>
+        <div class="hero-buttons">
+            <a href="#workshops" class="btn btn-primary">Explore Workshops <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#about" class="btn btn-outline">Discover More</a>
+        </div>
+        <div class="hero-stats">
+            <div><h3>03 Hrs</h3><p>Smart Automation</p></div>
+            <div><h3>03 Hrs</h3><p>Fullstack AI</p></div>
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="glow-circle"></div>
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+        <div class="ai-symbol"><i class="fa-solid fa-brain"></i><span>AI</span></div>
+        <div class="floating-card card-one"><i class="fa-solid fa-robot"></i> Smart Automation</div>
+        <div class="floating-card card-two"><i class="fa-solid fa-code"></i> Fullstack AI</div>
+    </div>
+</section>
+
+<section class="section about-section" id="about">
+    <div class="section-heading">
+        <span class="section-tag">ABOUT US</span>
+        <h2>Welcome to <span>SMNG Academy</span></h2>
+        <p>Where technology meets innovation and learning becomes practical.</p>
+    </div>
+    <div class="about-content">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900" alt="Technology learning and development">
+        </div>
+        <div class="about-text">
+            <h3>Building Skills for a Digital Future</h3>
+            <p>SMNG Academy is a technology-focused learning platform designed to help students explore emerging technologies and develop practical technical skills.</p>
+            <p>Through our specialized workshops, learners can gain knowledge, work on practical activities and understand real-world technology applications.</p>
+            <ul>
+                <li><i class="fa-solid fa-circle-check"></i> Practical learning approach</li>
+                <li><i class="fa-solid fa-circle-check"></i> Technology-focused workshops</li>
+                <li><i class="fa-solid fa-circle-check"></i> Hands-on project experience</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="section workshops-section" id="workshops">
+    <div class="section-heading">
+        <span class="section-tag">OUR PROGRAMS</span>
+        <h2>Explore Our <span>Workshops</span></h2>
+        <p>Choose your learning path and start building your future.</p>
+    </div>
+
+    <div class="workshop-grid">
+        <article class="workshop-card">
+            <div class="workshop-image automation-image">
+                <i class="fa-solid fa-robot"></i>
+                <span class="duration-badge">3 Hours</span>
+            </div>
+            <div class="workshop-info">
+                <span class="workshop-label">WORKSHOP 01</span>
+                <h3>Smart Automation</h3>
+                <p>Discover smart automation and learn how technology can simplify repetitive tasks and improve workflows.</p>
+                <button type="button" class="view-details-btn" data-workshop="Smart Automation">
+                    View Brief Details <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                <div class="workshop-features">
+                    <span><i class="fa-solid fa-clock"></i> 3 Hours</span>
+                    <span><i class="fa-solid fa-laptop-code"></i> Practical Training</span>
+                </div>
+                <a href="#register" class="workshop-btn" data-workshop="Smart Automation">
+                    Register for Workshop <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </article>
+
+        <article class="workshop-card featured-card">
+            <div class="workshop-image fullstack-image">
+                <i class="fa-solid fa-brain"></i>
+                <span class="duration-badge">3 Hours</span>
+            </div>
+            <div class="workshop-info">
+                <span class="workshop-label">WORKSHOP 02</span>
+                <h3>Fullstack AI</h3>
+                <p>Explore full-stack application development and understand how artificial intelligence can be integrated into modern applications.</p>
+                <button type="button" class="view-details-btn" data-workshop="Fullstack AI">
+                    View Brief Details <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                <div class="workshop-features">
+                    <span><i class="fa-solid fa-clock"></i> 3 Hours</span>
+                    <span><i class="fa-solid fa-code"></i> Practical Training</span>
+                </div>
+                <a href="#register" class="workshop-btn" data-workshop="Fullstack AI">
+                    Register for Workshop <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="section why-section" id="why-us">
+    <div class="section-heading">
+        <span class="section-tag">WHY SMNG ACADEMY</span>
+        <h2>Learn Beyond <span>Classrooms</span></h2>
+        <p>Develop your skills through an engaging learning experience.</p>
+    </div>
+    <div class="benefits-grid">
+        <div class="benefit-card"><i class="fa-solid fa-laptop-code"></i><h3>Hands-on Learning</h3><p>Learn through practical activities and technical exercises.</p></div>
+        <div class="benefit-card"><i class="fa-solid fa-lightbulb"></i><h3>Innovative Skills</h3><p>Explore modern technologies and new ideas.</p></div>
+        <div class="benefit-card"><i class="fa-solid fa-diagram-project"></i><h3>Project Based</h3><p>Understand concepts by developing practical projects.</p></div>
+        <div class="benefit-card"><i class="fa-solid fa-rocket"></i><h3>Future Ready</h3><p>Build a foundation for the evolving technology industry.</p></div>
+    </div>
+</section>
+
+<section class="section register-section" id="register">
+    <div class="register-content">
+        <span class="section-tag">JOIN OUR WORKSHOPS</span>
+        <h2>Ready to Start Your <span>Journey?</span></h2>
+        <p>Select your preferred workshop and send your registration enquiry directly to SMNG Academy through WhatsApp.</p>
+
+        <form id="registrationForm">
+            <div class="form-group">
+                <label for="studentName">Your Name</label>
+                <input type="text" id="studentName" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+                <label for="studentPhone">Mobile Number</label>
+                <input type="tel" id="studentPhone" placeholder="Enter your mobile number" pattern="[0-9]{10}" maxlength="10" required>
+            </div>
+            <div class="form-group">
+                <label for="collegeName">College / Institution</label>
+                <input type="text" id="collegeName" placeholder="Enter your college name">
+            </div>
+            <div class="form-group">
+                <label for="workshopSelect">Select Workshop</label>
+                <select id="workshopSelect" required>
+                    <option value="">Choose your workshop</option>
+                    <option value="Smart Automation - 03 Hours">Smart Automation (03 Hours)</option>
+                    <option value="Fullstack AI - 03 Hours">Fullstack AI (03 Hours)</option>
+                </select>
+            </div>
+            <button type="submit" class="btn btn-primary submit-btn">
+                <i class="fa-brands fa-whatsapp"></i> Register via WhatsApp
+            </button>
+        </form>
+    </div>
+</section>
+
+<section class="section contact-section" id="contact">
+    <div class="section-heading">
+        <span class="section-tag">GET IN TOUCH</span>
+        <h2>Contact <span>SMNG Academy</span></h2>
+        <p>Have questions about our workshops? Reach out to us.</p>
+    </div>
+    <div class="contact-grid">
+        <div class="contact-card"><i class="fa-solid fa-phone"></i><h3>Phone</h3><p>73588 12100</p></div>
+        <div class="contact-card"><i class="fa-solid fa-envelope"></i><h3>Email</h3><p>smngacademyiok@gmail.com</p></div>
+        <div class="contact-card"><i class="fa-solid fa-location-dot"></i><h3>Location</h3><p>87/3, New Road, Jeeva Nagar, Kalanivasal, Karaikudi, Tamil Nadu 630002</p></div>
+    </div>
+</section>
+
+<!-- WORKSHOP DETAILS POPUP -->
+<div class="modal-overlay" id="workshopModal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button type="button" class="modal-close" id="closeModal" aria-label="Close workshop details">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <span class="section-tag">WORKSHOP DETAILS</span>
+        <h2 id="modalTitle">Workshop Name</h2>
+        <p id="modalDescription"></p>
+        <h3>What You Will Learn</h3>
+        <ul id="modalTopics"></ul>
+        <button type="button" class="btn btn-primary" id="modalRegister">
+            Register Now <i class="fa-solid fa-arrow-right"></i>
+        </button>
+    </div>
+</div>
+</main>
+
+<footer class="footer">
+    <a href="#home" class="logo footer-logo">
+        <span class="logo-icon"><img src="smng logo.jpeg" alt="SMNG Academy logo" height="45" width="45" style="border-radius: 25px;"></span>
+        <span>SMNG <small>ACADEMY</small></span>
+    </a>
+    <p>Learn. Innovate. Automate. | Building a smarter future.</p>
+    <div class="footer-links">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#workshops">Workshops</a><a href="#contact">Contact</a>
+    </div>
+    <div class="footer-bottom">&copy; <span id="year"></span> SMNG Academy. All Rights Reserved.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
